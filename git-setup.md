@@ -1,0 +1,1 @@
+`git config --global core.autocrlf input` Checkout as is, commit unix style.
