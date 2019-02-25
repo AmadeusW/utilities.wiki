@@ -1,0 +1,1 @@
+* Instead of writing a comment that says "in 99% of cases we do X, so consider optimizing", say "in 1% we do Y", so that I know what are the edge cases
