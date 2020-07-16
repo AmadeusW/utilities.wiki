@@ -7,7 +7,10 @@
 * substitution ` Assert.False($1);`
 * regex ` (\S+)\.ShouldBeNull\(\);`
 * substitution ` Assert.Null($1);`
-* regex ` (\S+)\.ShouldBeNotNull\(\);`
+* regex ` (\S+)\.ShouldNotBeNull\(\);`
 * substitution ` Assert.NotNull($1);`
 * regex ` (\S+)\.ShouldBeEmpty\(\);`
 * substitution ` Assert.Empty($1);`
+* regex ` (\S+)\.ShouldNotBeEmpty\(\);`
+* substitution ` Assert.NotEmpty($1);`
+
