@@ -13,4 +13,10 @@ To list all conflicts
 ```
 git diff --name-only --diff-filter=U
 ```
-Question: How do I open every file in code?
+
+Occasional manual cleanup (tip: run it on schedule)
+```
+git gc
+git prune
+git gc --aggressive
+```
